@@ -1,4 +1,4 @@
-* [[Problems of V²Plan|v2-Plan-Problems]]
+* [[Problems of V²Plan|Problems-of-v2-Plan]]
 * [[Architecture|v2-Plan-Architecture]]
 * [[User Manual V²Plan|v2-Plan-User-Manual]]
 * [[V² Road Map|v2-Road-Map]]
