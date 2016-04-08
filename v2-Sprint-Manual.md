@@ -1,3 +1,7 @@
+Eventually this has to be moved to dedicated Contribution / Workflow section
+
+----
+
 - Introduction into Agile Development
 - Introduction to Sprint
 - GitHub's definition of Milestone
