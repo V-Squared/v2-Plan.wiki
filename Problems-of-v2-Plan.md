@@ -1,7 +1,3 @@
-- [ ] HC: Initial writing of article → [Problems of v2 Plan](../wiki/Problems-of-v2-Plan)
-- [ ] HC: Analyze and document that V²Plan is solving all Problems. If not then revise plan and check again. Repeat until all problems solved.
-
-
 # Problems of the past
 ## No clean cut between Campaign and Project Manager
 
@@ -26,9 +22,11 @@
 
 ## Project Manager track schedule of Project, reports to Campaign Manager
 
-## SCRUM Board with Waffle is very efficent
+## SCRUM Board with Waffle is very efficient
 - yet Waffle is optional!
 
 
+# Reference
+- [Issue►Understanding Problems of Planning V² Initiative](https://github.com/V-Squared/v2-Plan/issues/1)
 
 
