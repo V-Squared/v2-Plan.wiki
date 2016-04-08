@@ -1,0 +1,10 @@
+- Introduction into Agile Development
+- Introduction to Sprint
+- GitHub's definition of Milestone
+   - aka Project, represented in Bucket of Issues
+- Team
+- Kickoff Milestone
+- Weekly Sprint
+- Weekly Scrum
+- Continuous Production within Sprint
+- Latest Weekly Production per Sprint
