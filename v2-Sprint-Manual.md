@@ -8,3 +8,7 @@
 - Weekly Scrum
 - Continuous Production within Sprint
 - Latest Weekly Production per Sprint
+
+
+# Reference
+- [Issue►Write V² Sprint Manual](https://github.com/V-Squared/v2-Plan/issues/17)
