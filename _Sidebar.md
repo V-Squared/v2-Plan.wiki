@@ -5,3 +5,4 @@
 * [[V² Campaigns|v2-Campaigns]]
 * [[User Manual V² Jekyll|User-Manual-v2-Jekyll]]
 * [[True North]]
+* [[V² Sprint Manual|v2-Sprint-Manual]]
