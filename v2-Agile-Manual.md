@@ -15,4 +15,4 @@ Eventually this has to be moved to dedicated Contribution / Workflow section
 
 
 # Reference
-- [Issue►Write V² Sprint Manual](https://github.com/V-Squared/v2-Plan/issues/17)
+- [Issue►Write V² Agile Manual](https://github.com/V-Squared/v2-Plan/issues/17)
