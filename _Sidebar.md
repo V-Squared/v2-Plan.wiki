@@ -1,5 +1,5 @@
 * [[Problems of V²Plan|Problems-of-v2-Plan]]
-* [[Architecture V²Plan|Architecture-of-v2-Plan]]
+* [[Introduction V²Plan|Introduction-to-v2-Plan]]
 * [[User Manual V²Plan|User-Manual-v2-Plan]]
 * [[V² Road Map|v2-Road-Map]]
 * [[V² Campaigns|v2-Campaigns]]
