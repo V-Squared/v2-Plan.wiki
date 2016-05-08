@@ -1,8 +1,0 @@
-* [[Problems of V²Plan|Problems-of-v2-Plan]]
-* [[Introduction V²Plan|Introduction-to-v2-Plan]]
-* [[User Manual V²Plan|User-Manual-v2-Plan]]
-* [[V² Road Map|v2-Road-Map]]
-* [[V² Campaigns|v2-Campaigns]]
-* [[User Manual V² Jekyll|User-Manual-v2-Jekyll]]
-* [[True North]]
-* [[V² Agile Manual|v2-Agile-Manual]]
